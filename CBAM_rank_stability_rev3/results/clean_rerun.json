@@ -1,0 +1,20 @@
+{
+ "date": "2026-10-13 (UTC 08:58)",
+ "steps": [
+  "analysis.py",
+  "extended.py",
+  "build_validation_v2.py",
+  "audit_inputs.py",
+  "figures.py",
+  "build_supplement.py",
+  "check_numbers.py"
+ ],
+ "n_compared": 37,
+ "n_identical": 29,
+ "n_numeric_equal": 1,
+ "n_different": 0,
+ "figures_pixel_identical": 7,
+ "checks": "70 of 70",
+ "missing": [],
+ "new": []
+}

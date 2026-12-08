@@ -1,0 +1,57 @@
+rating,voltage_class,load_pct,efficiency_pct,evidence_status,title,url
+80PLUS,115V_INTERNAL,10,,not_applicable,,
+80PLUS,230V_EU_INTERNAL,10,,not_applicable,,
+BRONZE,230V_EU_INTERNAL,10,,not_applicable,,
+PLATINUM,115V_INTERNAL,10,,not_applicable,,
+SILVER,230V_EU_INTERNAL,10,,not_applicable,,
+GOLD,115V_INTERNAL,10,,not_applicable,,
+GOLD,230V_EU_INTERNAL,10,,not_applicable,,
+SILVER,115V_INTERNAL,10,,not_applicable,,
+PLATINUM,230V_EU_INTERNAL,10,,not_applicable,,
+BRONZE,115V_INTERNAL,10,,not_applicable,,
+TITANIUM,115V_INTERNAL,10,90.00,manufacturer_verified,What do the different PSU ratings mean? (80 PLUS efficiency tables),https://www.clearesult.com/80plus/80plus-psu-ratings-explained
+TITANIUM,230V_EU_INTERNAL,10,90.00,manufacturer_verified,What do the different PSU ratings mean? (80 PLUS efficiency tables),https://www.clearesult.com/80plus/80plus-psu-ratings-explained
+RUBY,230V_EU_INTERNAL,10,91.00,manufacturer_verified,What do the different PSU ratings mean? (80 PLUS efficiency tables),https://www.clearesult.com/80plus/80plus-psu-ratings-explained
+RUBY,115V_INTERNAL,10,91.00,manufacturer_verified,What do the different PSU ratings mean? (80 PLUS efficiency tables),https://www.clearesult.com/80plus/80plus-psu-ratings-explained
+80PLUS,115V_INTERNAL,20,80.00,manufacturer_verified,What do the different PSU ratings mean? (80 PLUS efficiency tables),https://www.clearesult.com/80plus/80plus-psu-ratings-explained
+BRONZE,115V_INTERNAL,20,82.00,manufacturer_verified,What do the different PSU ratings mean? (80 PLUS efficiency tables),https://www.clearesult.com/80plus/80plus-psu-ratings-explained
+80PLUS,230V_EU_INTERNAL,20,82.00,manufacturer_verified,What do the different PSU ratings mean? (80 PLUS efficiency tables),https://www.clearesult.com/80plus/80plus-psu-ratings-explained
+BRONZE,230V_EU_INTERNAL,20,85.00,manufacturer_verified,What do the different PSU ratings mean? (80 PLUS efficiency tables),https://www.clearesult.com/80plus/80plus-psu-ratings-explained
+SILVER,115V_INTERNAL,20,85.00,manufacturer_verified,What do the different PSU ratings mean? (80 PLUS efficiency tables),https://www.clearesult.com/80plus/80plus-psu-ratings-explained
+GOLD,115V_INTERNAL,20,87.00,manufacturer_verified,What do the different PSU ratings mean? (80 PLUS efficiency tables),https://www.clearesult.com/80plus/80plus-psu-ratings-explained
+SILVER,230V_EU_INTERNAL,20,87.00,manufacturer_verified,What do the different PSU ratings mean? (80 PLUS efficiency tables),https://www.clearesult.com/80plus/80plus-psu-ratings-explained
+PLATINUM,115V_INTERNAL,20,90.00,manufacturer_verified,What do the different PSU ratings mean? (80 PLUS efficiency tables),https://www.clearesult.com/80plus/80plus-psu-ratings-explained
+GOLD,230V_EU_INTERNAL,20,90.00,manufacturer_verified,What do the different PSU ratings mean? (80 PLUS efficiency tables),https://www.clearesult.com/80plus/80plus-psu-ratings-explained
+TITANIUM,115V_INTERNAL,20,92.00,manufacturer_verified,What do the different PSU ratings mean? (80 PLUS efficiency tables),https://www.clearesult.com/80plus/80plus-psu-ratings-explained
+PLATINUM,230V_EU_INTERNAL,20,92.00,manufacturer_verified,What do the different PSU ratings mean? (80 PLUS efficiency tables),https://www.clearesult.com/80plus/80plus-psu-ratings-explained
+RUBY,115V_INTERNAL,20,93.00,manufacturer_verified,What do the different PSU ratings mean? (80 PLUS efficiency tables),https://www.clearesult.com/80plus/80plus-psu-ratings-explained
+TITANIUM,230V_EU_INTERNAL,20,93.00,manufacturer_verified,What do the different PSU ratings mean? (80 PLUS efficiency tables),https://www.clearesult.com/80plus/80plus-psu-ratings-explained
+RUBY,230V_EU_INTERNAL,20,94.00,manufacturer_verified,What do the different PSU ratings mean? (80 PLUS efficiency tables),https://www.clearesult.com/80plus/80plus-psu-ratings-explained
+80PLUS,115V_INTERNAL,50,80.00,manufacturer_verified,What do the different PSU ratings mean? (80 PLUS efficiency tables),https://www.clearesult.com/80plus/80plus-psu-ratings-explained
+BRONZE,115V_INTERNAL,50,85.00,manufacturer_verified,What do the different PSU ratings mean? (80 PLUS efficiency tables),https://www.clearesult.com/80plus/80plus-psu-ratings-explained
+80PLUS,230V_EU_INTERNAL,50,85.00,manufacturer_verified,What do the different PSU ratings mean? (80 PLUS efficiency tables),https://www.clearesult.com/80plus/80plus-psu-ratings-explained
+BRONZE,230V_EU_INTERNAL,50,88.00,manufacturer_verified,What do the different PSU ratings mean? (80 PLUS efficiency tables),https://www.clearesult.com/80plus/80plus-psu-ratings-explained
+SILVER,115V_INTERNAL,50,88.00,manufacturer_verified,What do the different PSU ratings mean? (80 PLUS efficiency tables),https://www.clearesult.com/80plus/80plus-psu-ratings-explained
+SILVER,230V_EU_INTERNAL,50,90.00,manufacturer_verified,What do the different PSU ratings mean? (80 PLUS efficiency tables),https://www.clearesult.com/80plus/80plus-psu-ratings-explained
+GOLD,115V_INTERNAL,50,90.00,manufacturer_verified,What do the different PSU ratings mean? (80 PLUS efficiency tables),https://www.clearesult.com/80plus/80plus-psu-ratings-explained
+PLATINUM,115V_INTERNAL,50,92.00,manufacturer_verified,What do the different PSU ratings mean? (80 PLUS efficiency tables),https://www.clearesult.com/80plus/80plus-psu-ratings-explained
+GOLD,230V_EU_INTERNAL,50,92.00,manufacturer_verified,What do the different PSU ratings mean? (80 PLUS efficiency tables),https://www.clearesult.com/80plus/80plus-psu-ratings-explained
+TITANIUM,115V_INTERNAL,50,94.00,manufacturer_verified,What do the different PSU ratings mean? (80 PLUS efficiency tables),https://www.clearesult.com/80plus/80plus-psu-ratings-explained
+PLATINUM,230V_EU_INTERNAL,50,94.00,manufacturer_verified,What do the different PSU ratings mean? (80 PLUS efficiency tables),https://www.clearesult.com/80plus/80plus-psu-ratings-explained
+TITANIUM,230V_EU_INTERNAL,50,95.00,manufacturer_verified,What do the different PSU ratings mean? (80 PLUS efficiency tables),https://www.clearesult.com/80plus/80plus-psu-ratings-explained
+RUBY,115V_INTERNAL,50,95.00,manufacturer_verified,What do the different PSU ratings mean? (80 PLUS efficiency tables),https://www.clearesult.com/80plus/80plus-psu-ratings-explained
+RUBY,230V_EU_INTERNAL,50,96.00,manufacturer_verified,What do the different PSU ratings mean? (80 PLUS efficiency tables),https://www.clearesult.com/80plus/80plus-psu-ratings-explained
+80PLUS,115V_INTERNAL,100,80.00,manufacturer_verified,What do the different PSU ratings mean? (80 PLUS efficiency tables),https://www.clearesult.com/80plus/80plus-psu-ratings-explained
+BRONZE,115V_INTERNAL,100,82.00,manufacturer_verified,What do the different PSU ratings mean? (80 PLUS efficiency tables),https://www.clearesult.com/80plus/80plus-psu-ratings-explained
+80PLUS,230V_EU_INTERNAL,100,82.00,manufacturer_verified,What do the different PSU ratings mean? (80 PLUS efficiency tables),https://www.clearesult.com/80plus/80plus-psu-ratings-explained
+BRONZE,230V_EU_INTERNAL,100,85.00,manufacturer_verified,What do the different PSU ratings mean? (80 PLUS efficiency tables),https://www.clearesult.com/80plus/80plus-psu-ratings-explained
+SILVER,115V_INTERNAL,100,85.00,manufacturer_verified,What do the different PSU ratings mean? (80 PLUS efficiency tables),https://www.clearesult.com/80plus/80plus-psu-ratings-explained
+SILVER,230V_EU_INTERNAL,100,87.00,manufacturer_verified,What do the different PSU ratings mean? (80 PLUS efficiency tables),https://www.clearesult.com/80plus/80plus-psu-ratings-explained
+GOLD,115V_INTERNAL,100,87.00,manufacturer_verified,What do the different PSU ratings mean? (80 PLUS efficiency tables),https://www.clearesult.com/80plus/80plus-psu-ratings-explained
+PLATINUM,115V_INTERNAL,100,89.00,manufacturer_verified,What do the different PSU ratings mean? (80 PLUS efficiency tables),https://www.clearesult.com/80plus/80plus-psu-ratings-explained
+GOLD,230V_EU_INTERNAL,100,89.00,manufacturer_verified,What do the different PSU ratings mean? (80 PLUS efficiency tables),https://www.clearesult.com/80plus/80plus-psu-ratings-explained
+PLATINUM,230V_EU_INTERNAL,100,90.00,manufacturer_verified,What do the different PSU ratings mean? (80 PLUS efficiency tables),https://www.clearesult.com/80plus/80plus-psu-ratings-explained
+TITANIUM,115V_INTERNAL,100,90.00,manufacturer_verified,What do the different PSU ratings mean? (80 PLUS efficiency tables),https://www.clearesult.com/80plus/80plus-psu-ratings-explained
+TITANIUM,230V_EU_INTERNAL,100,91.00,manufacturer_verified,What do the different PSU ratings mean? (80 PLUS efficiency tables),https://www.clearesult.com/80plus/80plus-psu-ratings-explained
+RUBY,115V_INTERNAL,100,91.00,manufacturer_verified,What do the different PSU ratings mean? (80 PLUS efficiency tables),https://www.clearesult.com/80plus/80plus-psu-ratings-explained
+RUBY,230V_EU_INTERNAL,100,92.00,manufacturer_verified,What do the different PSU ratings mean? (80 PLUS efficiency tables),https://www.clearesult.com/80plus/80plus-psu-ratings-explained

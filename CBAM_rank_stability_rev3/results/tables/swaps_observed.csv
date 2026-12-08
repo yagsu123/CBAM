@@ -1,0 +1,13 @@
+sector,higher_2026,overtaken_by,phi_star,phi_prev,phi_swap,observed,predicted,period
+Aluminium,Russian Federation,Bahrain,0.9563413282087264,0.975,0.95,2027,2027,base
+Aluminium,Russian Federation,United Kingdom,0.036482306892428124,0.14,0.0,2034,2034,scenario
+Fertilisers,China,Morocco,0.7822222313664566,0.9,0.775,2029,2029,base
+Fertilisers,China,Türkiye,0.38295514255439167,0.39,0.265,2032,2032,scenario
+Fertilisers,China,Egypt,0.5071450720447362,0.515,0.39,2031,2031,scenario
+Fertilisers,Türkiye,Egypt,0.577929266329887,0.775,0.515,2030,2030,base
+Fertilisers,Chile,Algeria,0.7016650766462871,0.775,0.515,2030,2030,base
+Fertilisers,Uzbekistan,Algeria,0.8450714417834171,0.9,0.775,2029,2029,base
+Iron & steel,Russian Federation,Türkiye,0.8562564603819923,0.9,0.775,2029,2029,base
+Iron & steel,Indonesia,Ukraine,0.04630524039122558,0.14,0.0,2034,2034,scenario
+Iron & steel,Viet Nam,"Korea, Republic of (South Korea)",0.09918872771286935,0.14,0.0,2034,2034,scenario
+Iron & steel,United Kingdom,Taiwan,0.47894082486629613,0.515,0.39,2031,2031,scenario

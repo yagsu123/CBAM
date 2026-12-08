@@ -1,0 +1,26 @@
+{
+ "decomposition_max_abs_resid_eur": 7624250.260635695,
+ "decomposition_share_rows_floor_binding": 0.026083384678578764,
+ "cement_white_C2026_m": 613.2013944833201,
+ "cement_white_rbo_2030": 0.9881347326293444,
+ "cement_white_spearman_2030": 0.9956521739130434,
+ "price_levels_total_2026_bn": {
+  "60": 7.99629025548011,
+  "75.36": 10.04334056088302,
+  "100": 13.327150425800184
+ },
+ "price_rank_check_spearman_steel_2026": 0.9999999999999999,
+ "meta_dv": {
+  "filename": "DV correcting act_final update_06.08.xlsx",
+  "version": "2",
+  "version_date": "2026-08-06",
+  "retrieved": "2026-09-24",
+  "sha256": "900583811c7e1194799eb9bdbad2d6d7e1100f5a7d80a664c1584a8fce6f9f35"
+ },
+ "n_trade_rows_2024": 8361,
+ "h1_pairs_same_bm": 175273,
+ "h1_reversals_same_bm": 0,
+ "h1_pairs_diff_bm": 30656,
+ "h1_reversals_diff_bm": 7141,
+ "swap_match": "221/225"
+}

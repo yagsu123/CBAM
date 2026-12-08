@@ -1,0 +1,6 @@
+param_code,value,note
+ETA_REG_MAX,0.800000,"Board regulator efficiency used in eq. (4). Engineering assumption, evidence level 4"
+ETA_REG_TYP,0.850000,"Board regulator efficiency used in eq. (3). Engineering assumption, evidence level 4"
+USE_DAYS,365.000000,Days per year
+USE_H_PER_DAY,8.000000,"Base usage, hours per day"
+USE_YEARS,5.000000,Assessment period N

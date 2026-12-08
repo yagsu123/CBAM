@@ -1,0 +1,31 @@
+stage,sector,rows,tonnes
+1 partner rows (aggregates removed),Cement,409,33164795.464999996
+1 partner rows (aggregates removed),Aluminium,2578,21658018.787
+1 partner rows (aggregates removed),Fertilisers,1199,32663036.359
+1 partner rows (aggregates removed),Iron & steel,11911,191470554.44799998
+1 partner rows (aggregates removed),Hydrogen,47,22528.179000000004
+"2 extra-EU origins in scope (EU27, EEA-EFTA, CH, XC/XL, Q* removed)",Cement,229,11854649.523999998
+"2 extra-EU origins in scope (EU27, EEA-EFTA, CH, XC/XL, Q* removed)",Aluminium,1648,6061444.865999999
+"2 extra-EU origins in scope (EU27, EEA-EFTA, CH, XC/XL, Q* removed)",Fertilisers,526,10153444.127999999
+"2 extra-EU origins in scope (EU27, EEA-EFTA, CH, XC/XL, Q* removed)",Iron & steel,6264,71862435.35800001
+"2 extra-EU origins in scope (EU27, EEA-EFTA, CH, XC/XL, Q* removed)",Hydrogen,20,117.624
+3 out-of-scope / double-counted codes removed,Cement,229,11854649.523999998
+3 out-of-scope / double-counted codes removed,Aluminium,1322,5700626.381000001
+3 out-of-scope / double-counted codes removed,Fertilisers,526,10153444.127999999
+3 out-of-scope / double-counted codes removed,Iron & steel,6264,71862435.35800001
+3 out-of-scope / double-counted codes removed,Hydrogen,20,117.624
+4 default value attached (country or fallback),Cement,229,11854649.524
+4 default value attached (country or fallback),Aluminium,1322,5700626.381
+4 default value attached (country or fallback),Fertilisers,526,10153444.127999999
+4 default value attached (country or fallback),Iron & steel,6264,71862435.358
+4 default value attached (country or fallback),Hydrogen,20,117.624
+5 benchmark resolved (usable),Cement,229,11854649.524
+5 benchmark resolved (usable),Aluminium,1322,5700626.381
+5 benchmark resolved (usable),Fertilisers,526,10153444.127999999
+5 benchmark resolved (usable),Iron & steel,6092,70828552.891
+5 benchmark resolved (usable),Hydrogen,20,117.624
+"6 ranking population (partner >= 1,000 t)",Cement,24,11852995.953
+"6 ranking population (partner >= 1,000 t)",Aluminium,49,5696951.607
+"6 ranking population (partner >= 1,000 t)",Fertilisers,26,10148526.397000002
+"6 ranking population (partner >= 1,000 t)",Iron & steel,58,70819919.71599999
+"6 ranking population (partner >= 1,000 t)",Hydrogen,0,0.0

@@ -1,0 +1,56 @@
++---------------+
+| stored_run_id |
++---------------+
+|             2 |
++---------------+
++----+--------+--------------------------------------------------------------------------------------+-------------------------------------+
+| id | result | name                                                                                 | detail                              |
++----+--------+--------------------------------------------------------------------------------------+-------------------------------------+
+|  1 | PASS   | REGRESSION ASRock high partial = 6 + 0.7/0.80 + 5.082 = 11.957 (design ref unscaled) | actual=11.957000 expected=11.957000 |
+|  2 | PASS   | REGRESSION MSI high partial = 6 + 2.1 = 8.10                                         | actual=8.100000 expected=8.100000   |
+|  3 | PASS   | REGRESSION old buggy value 13.457 must NOT appear (ASRock)                           | actual=1.500000 expected=1.500000   |
+|  4 | PASS   | ASUS high partial equals ASRock (same documented parts)                              | actual=11.957000 expected=11.957000 |
+|  5 | PASS   | GIGABYTE high partial equals ASRock                                                  | actual=11.957000 expected=11.957000 |
+|  6 | PASS   | ASRock lower bound = codec idle 0.018                                                | actual=0.018000 expected=0.018000   |
+|  7 | PASS   | MSI lower bound = 1.5 + 0.018                                                        | actual=1.518000 expected=1.518000   |
+|  8 | PASS   | ASRock typical partial = 0.818 + 0.432                                               | actual=1.250000 expected=1.250000   |
+|  9 | PASS   | MSI typical partial = 1.5 + 0.432                                                    | actual=1.932000 expected=1.932000   |
+| 10 | PASS   | k = 8*365*0.675*5/(1000*0.90) = 10.95                                                | actual=10.950000 expected=10.950000 |
+| 11 | PASS   | Table V S1 low = 0.625                                                               | actual=0.625000 expected=0.625000   |
+| 12 | PASS   | Table V S2 low = 0.800                                                               | actual=0.800000 expected=0.800000   |
+| 13 | PASS   | Table V S3 (A chip-level) low = 0.625                                                | actual=0.625000 expected=0.625000   |
+| 14 | PASS   | Table V S3 (A chip-level) high = 2.625 = 2.1/0.80                                    | actual=2.625000 expected=2.625000   |
+| 15 | PASS   | Table V S4 (A chip-level, B module) low = 0.800                                      | actual=0.800000 expected=0.800000   |
+| 16 | PASS   | Table V S5 low = 0.475                                                               | actual=0.475000 expected=0.475000   |
+| 17 | PASS   | Table V S5 high = 1.89                                                               | actual=1.890000 expected=1.890000   |
+| 18 | PASS   | Table V S6 low = 0.325                                                               | actual=0.325000 expected=0.325000   |
+| 19 | PASS   | Table V S6 high = 1.68                                                               | actual=1.680000 expected=1.680000   |
+| 20 | PASS   | Union low = 0.325 W                                                                  | actual=0.325000 expected=0.325000   |
+| 21 | PASS   | Union high = 2.625 W                                                                 | actual=2.625000 expected=2.625000   |
+| 22 | PASS   | Union kg low = 3.6 (3.56)                                                            | actual=3.560000 expected=3.560000   |
+| 23 | PASS   | Union kg high = 28.7 (28.74)                                                         | actual=28.740000 expected=28.744000 |
+| 24 | PASS   | typical total unknown (NULL) for every board                                         | eq (3)                              |
+| 25 | PASS   | high total unbounded (NULL) for every board                                          | eq (4)                              |
+| 26 | PASS   | coverage 8 of 21 typical, 11 of 21 maximum (Table IV)                                | Table IV totals                     |
+| 27 | PASS   | no power_values row holds a zero stand-in for a missing value                        | zero would hide unknowns            |
+| 28 | PASS   | value without a source is rejected                                                   | source_id NOT NULL                  |
+| 29 | PASS   | design reference stored as a typical value is rejected                               | ck_pv_design                        |
+| 30 | PASS   | negative watts rejected                                                              | ck_pv_nonneg                        |
+| 31 | PASS   | same function twice on one board rejected                                            | uq_board_part                       |
+| 32 | PASS   | run stored with 4 result rows                                                        | one row per board                   |
+| 33 | PASS   | fresh run is current                                                                 | no drift yet                        |
+| 34 | PASS   | stored run reproduces ASRock high 11.957                                             | actual=11.957000 expected=11.957000 |
+| 35 | PASS   | UPDATE of stored results is blocked (append-only)                                    | trigger                             |
+| 36 | PASS   | UPDATE of a stored run is blocked                                                    | trigger                             |
+| 37 | PASS   | changing an input flags the latest run STALE                                         | drift view                          |
+| 38 | PASS   | reverting the input makes it current again                                           | drift view                          |
+| 39 | PASS   | idle above max: run refused by validation gate                                       | v_model_checks                      |
+| 40 | PASS   | refused run left nothing behind                                                      | no half-written run                 |
+| 41 | PASS   | deleting a run removes its results                                                   | ON DELETE CASCADE                   |
+| 42 | PASS   | v_model_checks is empty on clean data                                                | no problems                         |
++----+--------+--------------------------------------------------------------------------------------+-------------------------------------+
++--------+--------+-------+
+| passed | failed | total |
++--------+--------+-------+
+|     42 |      0 |    42 |
++--------+--------+-------+

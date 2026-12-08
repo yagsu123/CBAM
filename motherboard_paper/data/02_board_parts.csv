@@ -1,0 +1,22 @@
+config_code,function_code,model_name,quantity,ident_status,beta,idle_w,typ_w,max_w,max_boundary,typ_board_w,max_board_w
+B860-ASR,PCH,Intel B860 PCH,1,confirmed,0,,,6.000,design_reference,,6
+B860-ASR,LAN,Realtek RTL8125BG 2.5GbE,1,confirmed,1,,,0.700,chip,,0.8749999999999999
+B860-ASR,WIFI,Wi-Fi 6E module (Intel AX210 as proxy),1,unknown,0,,0.818,5.082,module,0.818,5.082
+B860-ASR,CODEC,Realtek ALC897 audio codec (ALC887 datasheet as proxy),1,confirmed,0,0.018,0.432,,,0.432,
+B860-ASR,SUPERIO,Super I/O controller (model unknown),1,unknown,0,,,,,,
+B860-ASUS,PCH,Intel B860 PCH,1,confirmed,0,,,6.000,design_reference,,6
+B860-ASUS,LAN,Realtek RTL8125BG 2.5GbE,1,inferred,1,,,0.700,chip,,0.8749999999999999
+B860-ASUS,WIFI,Wi-Fi 6E module (Intel AX210 as proxy),1,unknown,0,,0.818,5.082,module,0.818,5.082
+B860-ASUS,CODEC,Realtek ALC897 audio codec (ALC887 datasheet as proxy),1,inferred,0,0.018,0.432,,,0.432,
+B860-ASUS,SUPERIO,Super I/O controller (model unknown),1,unknown,0,,,,,,
+B860-ASUS,RGB,RGB lighting controller (model unknown),1,unknown,0,,,,,,
+B860-GB,PCH,Intel B860 PCH,1,confirmed,0,,,6.000,design_reference,,6
+B860-GB,LAN,Realtek RTL8125BG 2.5GbE,1,inferred,1,,,0.700,chip,,0.8749999999999999
+B860-GB,WIFI,Wi-Fi 6E module (Intel AX210 as proxy),1,confirmed,0,,0.818,5.082,module,0.818,5.082
+B860-GB,CODEC,Realtek ALC897 audio codec (ALC887 datasheet as proxy),1,inferred,0,0.018,0.432,,,0.432,
+B860-GB,SUPERIO,Super I/O controller (model unknown),1,unknown,0,,,,,,
+B860-MSI,PCH,Intel B860 PCH,1,confirmed,0,,,6.000,design_reference,,6
+B860-MSI,LAN,Realtek RTL8126 5GbE,1,confirmed,0,1.500,1.500,2.100,unstated,1.5,2.1
+B860-MSI,WIFI,Wi-Fi 7 module (model unknown),1,unknown,0,,,,,,
+B860-MSI,CODEC,Realtek ALC897 audio codec (ALC887 datasheet as proxy),1,inferred,0,0.018,0.432,,,0.432,
+B860-MSI,SUPERIO,Super I/O controller (model unknown),1,unknown,0,,,,,,

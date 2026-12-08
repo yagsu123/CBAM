@@ -1,0 +1,7 @@
+scenario,meaning,dp_low_w,dp_high_w,dm_low_kg_5y,dm_high_kg_5y
+S1,A module-level; B chip-level (divided by eta_reg 0.80),0.6250,2.1000,6.84,23.00
+S2,A module-level; B already includes its own regulator,0.8000,2.1000,8.76,23.00
+S3,A chip-level (max divided by eta_reg 0.80); B chip-level (divided by 0.80),0.6250,2.6250,6.84,28.74
+S4,A chip-level (max divided by eta_reg 0.80); B module-level,0.8000,2.6250,8.76,28.74
+S5,"sensitivity: host-side 0.90 conversion loss stripped from A, nothing added back",0.4750,1.8900,5.20,20.70
+S6,"sensitivity: host-side 0.80 conversion loss stripped from A, nothing added back",0.3250,1.6800,3.56,18.40

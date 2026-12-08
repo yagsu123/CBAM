@@ -1,0 +1,13 @@
+{
+ "official_file": "data/raw/trade_eurostat.csv",
+ "official_sha256": "fead5cc034b52dff7396ff205f8c56325bae740790087cb7c90bec64c299a0db",
+ "scope": "12 steel CN8 codes x 19 partners, 2020-2024, quantity and value, summed over 27 EU reporters",
+ "cells_compared": 418,
+ "cells_equal": 418,
+ "cells_differ": 0,
+ "only_official": 1226,
+ "only_mirror": 0,
+ "max_abs_diff_tonnes": 3.637978807091713e-12,
+ "max_abs_diff_eur": 0.0,
+ "coverage_share_of_2024_retained_tonnes": 0.000823753821171217
+}

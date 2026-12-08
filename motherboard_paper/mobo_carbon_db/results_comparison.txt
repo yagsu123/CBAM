@@ -1,0 +1,141 @@
++--------+
+| run_id |
++--------+
+|      1 |
++--------+
++----------------------+
+| section              |
++----------------------+
+| == Run parameters == |
++----------------------+
++--------+--------------------+-----------------+----------------+--------------+------------+
+| run_id | factor_code        | grid_kg_per_kwh | grid_gas_scope | years_of_use | pcf_region |
++--------+--------------------+-----------------+----------------+--------------+------------+
+|      1 | IN_CEA_WAEF_FY2425 |        0.710000 | CO2            |          5.0 | Europe     |
++--------+--------------------+-----------------+----------------+--------------+------------+
++----------------------------------+
+| section                          |
++----------------------------------+
+| == Motherboard specifications == |
++----------------------------------+
++--------------+--------------+----------------------------------------+---------+------------+-------------+------------+---------------+------------------+--------------+------------------+--------------+
+| config_code  | manufacturer | system_model                           | socket  | chipset    | memory_type | dimm_slots | max_memory_gb | m2_storage_slots | pcie_max_gen | vpro_support     | chassis_type |
++--------------+--------------+----------------------------------------+---------+------------+-------------+------------+---------------+------------------+--------------+------------------+--------------+
+| DELL-QBT1250 | Dell         | Dell Pro Tower Plus QBT1250            | LGA1851 | Q870       | DDR5        |          4 |           128 |                3 |         NULL | config_dependent | Tower        |
+| HP-ED8-G1I   | HP           | HP EliteDesk 8 Tower G1i               | LGA1851 | Q870       | DDR5        |          4 |           128 |                3 |            5 | yes              | Tower        |
+| LEN-M90T-G6  | Lenovo       | Lenovo ThinkCentre M90t Gen 6          | LGA1851 | Q870       | DDR5        |          4 |           128 |                3 |         NULL | yes              | Tower        |
+| ASUS-B900MF  | ASUS         | ASUS ExpertCenter B900MF               | LGA1851 | UNVERIFIED | DDR5        |          4 |           128 |                2 |            4 | yes              | Mini tower   |
+| B860-ASUS    | ASUS         | Test bench: ASUS PRIME B860-PLUS WIFI  | LGA1851 | B860       | DDR5        |          4 |           256 |                2 |         NULL | unknown          | Open bench   |
+| B860-MSI     | MSI          | Test bench: MSI PRO B860-P WIFI        | LGA1851 | B860       | DDR5        |          4 |          NULL |                3 |         NULL | unknown          | Open bench   |
+| B860-GB      | GIGABYTE     | Test bench: GIGABYTE B860 EAGLE WIFI6E | LGA1851 | B860       | DDR5        |          4 |           256 |                3 |         NULL | unknown          | Open bench   |
+| B860-ASR     | ASRock       | Test bench: ASRock B860 Pro RS WiFi    | LGA1851 | B860       | DDR5        |          4 |           256 |                3 |         NULL | unknown          | Open bench   |
++--------------+--------------+----------------------------------------+---------+------------+-------------+------------+---------------+------------------+--------------+------------------+--------------+
++---------------------------+
+| section                   |
++---------------------------+
+| == Emission comparison == |
++---------------------------+
++--------------+--------------+------------------------+-------------------------+--------------------------+-------------------------+-----------------------------+---------------------------+------------------------------+---------------+-----------------+
+| config_code  | manufacturer | board_embodied_kg_co2e | board_embodied_evidence | board_operational_kg_co2 | board_operational_state | system_embodied_kg_co2e_ref | system_operational_kg_co2 | system_operational_evidence  | results_known | results_unknown |
++--------------+--------------+------------------------+-------------------------+--------------------------+-------------------------+-----------------------------+---------------------------+------------------------------+---------------+-----------------+
+| ASUS-B900MF  | ASUS         |                   NULL | unverified              |                     NULL | unknown                 |                        NULL |                      NULL | unverified                   |             0 |               4 |
+| B860-ASR     | ASRock       |                   NULL | unverified              |                     NULL | NULL                    |                        NULL |                      NULL | NULL                         |             0 |               2 |
+| B860-ASUS    | ASUS         |                   NULL | unverified              |                     NULL | NULL                    |                        NULL |                      NULL | NULL                         |             0 |               2 |
+| B860-GB      | GIGABYTE     |                   NULL | unverified              |                     NULL | NULL                    |                        NULL |                      NULL | NULL                         |             0 |               2 |
+| B860-MSI     | MSI          |                   NULL | unverified              |                     NULL | NULL                    |                        NULL |                      NULL | NULL                         |             0 |               2 |
+| DELL-QBT1250 | Dell         |                   NULL | unverified              |                     NULL | unknown                 |                     109.000 |                   153.360 | inferred_requires_validation |             2 |               2 |
+| HP-ED8-G1I   | HP           |                 62.608 | unverified              |                     NULL | unknown                 |                     122.760 |                   277.255 | inferred_requires_validation |             3 |               1 |
+| LEN-M90T-G6  | Lenovo       |                   NULL | unverified              |                     NULL | unknown                 |                        NULL |                   355.710 | inferred_requires_validation |             1 |               3 |
++--------------+--------------+------------------------+-------------------------+--------------------------+-------------------------+-----------------------------+---------------------------+------------------------------+---------------+-----------------+
++--------------------------------------+
+| section                              |
++--------------------------------------+
+| == How each number was calculated == |
++--------------------------------------+
++--------------+-------------+--------------+----------+-----------+-------------+------------------------------+----------------------------------------------------------------------------------------------------------------------------------------------------+
+| config_code  | phase       | scope        | kg_value | gas_scope | value_state | evidence_status              | method                                                                                                                                             |
++--------------+-------------+--------------+----------+-----------+-------------+------------------------------+----------------------------------------------------------------------------------------------------------------------------------------------------+
+| ASUS-B900MF  | embodied    | motherboard  |     NULL | CO2e      | unknown     | unverified                   | No PCF for region Europe — board embodied carbon unknown                                                                                         |
+| ASUS-B900MF  | embodied    | whole_system |     NULL | CO2e      | unknown     | unverified                   | No PCF manufacturing figure for region Europe                                                                                                      |
+| ASUS-B900MF  | operational | motherboard  |     NULL | CO2       | unknown     | unverified                   | Annual energy (motherboard_only) unknown — no value used                                                                                         |
+| ASUS-B900MF  | operational | whole_system |     NULL | CO2       | unknown     | unverified                   | Annual energy (whole_system) unknown — no value used                                                                                             |
+| B860-ASR     | embodied    | motherboard  |     NULL | CO2e      | unknown     | unverified                   | No PCF for region Europe — board embodied carbon unknown                                                                                         |
+| B860-ASR     | embodied    | whole_system |     NULL | CO2e      | unknown     | unverified                   | No PCF manufacturing figure for region Europe                                                                                                      |
+| B860-ASUS    | embodied    | motherboard  |     NULL | CO2e      | unknown     | unverified                   | No PCF for region Europe — board embodied carbon unknown                                                                                         |
+| B860-ASUS    | embodied    | whole_system |     NULL | CO2e      | unknown     | unverified                   | No PCF manufacturing figure for region Europe                                                                                                      |
+| B860-GB      | embodied    | motherboard  |     NULL | CO2e      | unknown     | unverified                   | No PCF for region Europe — board embodied carbon unknown                                                                                         |
+| B860-GB      | embodied    | whole_system |     NULL | CO2e      | unknown     | unverified                   | No PCF manufacturing figure for region Europe                                                                                                      |
+| B860-MSI     | embodied    | motherboard  |     NULL | CO2e      | unknown     | unverified                   | No PCF for region Europe — board embodied carbon unknown                                                                                         |
+| B860-MSI     | embodied    | whole_system |     NULL | CO2e      | unknown     | unverified                   | No PCF manufacturing figure for region Europe                                                                                                      |
+| DELL-QBT1250 | embodied    | motherboard  |     NULL | CO2e      | unknown     | unverified                   | PCF has no mainboard share — board embodied carbon unknown                                                                                       |
+| DELL-QBT1250 | embodied    | whole_system |  109.000 | CO2e      | known       | third_party_corroborated     | PCF manufacturing stage = 109.00 kg CO2e (PCF configuration may differ from reference build)                                                       |
+| DELL-QBT1250 | operational | motherboard  |     NULL | CO2       | unknown     | unverified                   | Annual energy (motherboard_only) unknown — no value used                                                                                         |
+| DELL-QBT1250 | operational | whole_system |  153.360 | CO2       | known       | inferred_requires_validation | 43.20 kWh/yr x 5.0 yr x 0.710 kg CO2/kWh (IN_CEA_WAEF_FY2425); energy basis: pcf_use_assumption, tested config differs                             |
+| HP-ED8-G1I   | embodied    | motherboard  |   62.608 | CO2e      | known       | unverified                   | manufacturing 122.76 kg CO2e (= total 186.00 x 66.00%) x board share 51.00% ("Main board and other boards") — WARNING: breakdown sums to 115.00% |
+| HP-ED8-G1I   | embodied    | whole_system |  122.760 | CO2e      | known       | third_party_corroborated     | PCF manufacturing stage = 122.76 kg CO2e (PCF configuration may differ from reference build)                                                       |
+| HP-ED8-G1I   | operational | motherboard  |     NULL | CO2       | unknown     | unverified                   | Annual energy (motherboard_only) unknown — no value used                                                                                         |
+| HP-ED8-G1I   | operational | whole_system |  277.255 | CO2       | known       | inferred_requires_validation | 78.10 kWh/yr x 5.0 yr x 0.710 kg CO2/kWh (IN_CEA_WAEF_FY2425); energy basis: pcf_use_assumption, tested config unknown                             |
+| LEN-M90T-G6  | embodied    | motherboard  |     NULL | CO2e      | unknown     | unverified                   | No PCF for region Europe — board embodied carbon unknown                                                                                         |
+| LEN-M90T-G6  | embodied    | whole_system |     NULL | CO2e      | unknown     | unverified                   | No PCF manufacturing figure for region Europe                                                                                                      |
+| LEN-M90T-G6  | operational | motherboard  |     NULL | CO2       | unknown     | unverified                   | Annual energy (motherboard_only) unknown — no value used                                                                                         |
+| LEN-M90T-G6  | operational | whole_system |  355.710 | CO2       | known       | inferred_requires_validation | 100.20 kWh/yr x 5.0 yr x 0.710 kg CO2/kWh (IN_CEA_WAEF_FY2425); energy basis: energy_star_tec, tested config differs                               |
++--------------+-------------+--------------+----------+-----------+-------------+------------------------------+----------------------------------------------------------------------------------------------------------------------------------------------------+
++---------------------------------+
+| section                         |
++---------------------------------+
+| == Is each comparison ready? == |
++---------------------------------+
++-------------+--------------+---------+-------+------------------------+-----------+
+| phase       | scope        | configs | known | known_and_corroborated | status    |
++-------------+--------------+---------+-------+------------------------+-----------+
+| embodied    | motherboard  |       8 |     1 |                      0 | NOT READY |
+| embodied    | whole_system |       8 |     2 |                      2 | NOT READY |
+| operational | motherboard  |       4 |     0 |                      0 | NOT READY |
+| operational | whole_system |       4 |     3 |                      0 | NOT READY |
++-------------+--------------+---------+-------+------------------------+-----------+
++----------------------------------------------+
+| section                                      |
++----------------------------------------------+
+| == Validation checks (expect 0 rows each) == |
++----------------------------------------------+
++-----------------------------+------------+
+| check_name                  | violations |
++-----------------------------+------------+
+| board fields without source |          0 |
+| BOM shape                   |          0 |
+| anchor board not in BOM     |          0 |
++-----------------------------+------------+
++----------------------+
+| section              |
++----------------------+
+| == Open data gaps == |
++----------------------+
++--------+-----------------------------+------------------------------------------------+-------------------+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| gap_id | entity_table                | field_name                                     | blocks_comparison | evidence_needed                                                                                                                                                                               |
++--------+-----------------------------+------------------------------------------------+-------------------+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+|      1 | motherboards                | chipset                                        |                 1 | Explicit chipset statement in ASUS B900MF manual/service documentation or from ASUS                                                                                                           |
+|      2 | pcf_manufacturing_breakdown | HP share_pct                                   |                 1 | HP PCF breakdown sums to 115% as extracted; open the HP PDF and re-read the percentages                                                                                                       |
+|      5 | product_carbon_footprints   | Dell board share                               |                 1 | Dell PCF manufacturing breakdown by part (mainboard share) needed for board embodied carbon                                                                                                   |
+|      6 | product_carbon_footprints   | Lenovo PCF                                     |                 1 | Lenovo PCF for M90t Gen 6 with mainboard share                                                                                                                                                |
+|      7 | product_carbon_footprints   | ASUS PCF                                       |                 1 | ASUS PCF / LCA for B900MF with mainboard share                                                                                                                                                |
+|      8 | energy_profiles             | ASUS whole_system                              |                 1 | ENERGY STAR record or ASUS PCF energy demand for B900MF                                                                                                                                       |
+|      9 | energy_profiles             | motherboard_only (all)                         |                 1 | Motherboard-only electricity: requires measurement (see literature review, Direction B)                                                                                                       |
+|     17 | board_power_measurements    | power_w (idle/typical/load)                    |                 1 | Measure B860-ASR: same CPU/RAM/SSD/PSU, identical workload, wall meter or DC rail logging                                                                                                     |
+|     18 | board_power_measurements    | power_w (idle/typical/load)                    |                 1 | Measure B860-ASUS: same CPU/RAM/SSD/PSU, identical workload, wall meter or DC rail logging                                                                                                    |
+|     19 | board_power_measurements    | power_w (idle/typical/load)                    |                 1 | Measure B860-GB: same CPU/RAM/SSD/PSU, identical workload, wall meter or DC rail logging                                                                                                      |
+|     20 | board_power_measurements    | power_w (idle/typical/load)                    |                 1 | Measure B860-MSI: same CPU/RAM/SSD/PSU, identical workload, wall meter or DC rail logging                                                                                                     |
+|     24 | components                  | PSU model / rating                             |                 1 | Choose one PSU (record model, wattage, 80 PLUS level) and use it for all four boards                                                                                                          |
+|      3 | pcf_stages                  | HP share_pct                                   |                 0 | HP stage shares inconsistent (APAC 66% + 54% > 100%); re-read original PDF                                                                                                                    |
+|      4 | product_carbon_footprints   | Dell PCF original                              |                 0 | Download original Dell PCF PDF from Dell Product Carbon Footprints portal and record boundary, functional unit, year                                                                          |
+|     11 | components                  | rated_output                                   |                 0 | Lenovo PSREF PSU rating for reference config                                                                                                                                                  |
+|     12 | components                  | rated_output                                   |                 0 | Choose ASUS reference PSU option (180/330/500 W)                                                                                                                                              |
+|     13 | motherboards                | socket (all)                                   |                 0 | OEM documents do not state the socket; currently inferred from CPU support                                                                                                                    |
+|     14 | motherboards                | m2_storage_slots                               |                 0 | Confirm M.2 count from Dell manual Internal slots table                                                                                                                                       |
+|     15 | data_sources                | HP datasheet                                   |                 0 | Re-download HP datasheet from hp.com (current copy is reseller-hosted)                                                                                                                        |
+|     16 | data_sources                | Lenovo PSREF                                   |                 0 | Verify Lenovo specs on psref.lenovo.com                                                                                                                                                       |
+|     25 | carbon_price_scenarios      | IN_CCTS_OFFICIAL                               |                 0 | Add CERC-approved floor/forbearance price and first discovered CCC price (IEX/PXIL/HPX) when published                                                                                        |
+|     26 | data_sources                | CERC_CCC_2026                                  |                 0 | Re-download CERC regulation from cercind.gov.in (current copy is a third-party mirror)                                                                                                        |
+|     27 | data_sources                | url of 4 sources (Liu, ADLINK, ALC887, 8125BG) |                 0 | Record the exact URL or DOI and re-read each value at the original publisher                                                                                                                  |
+|     28 | board_parts                 | power: Super I/O, RGB, Wi-Fi 7 module          |                 0 | No public power figure found; values stay UNKNOWN (never 0)                                                                                                                                   |
+|     29 | board_parts                 | regulator_fed (codec, RTL8126)                 |                 0 | Author decision: Table II marks the codec "chip" boundary and Sec. III-E divides chip values by eta_reg, but the published 1.25 W / 1.93 W typical sums leave the codec unscaled. See README. |
++--------+-----------------------------+------------------------------------------------+-------------------+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+

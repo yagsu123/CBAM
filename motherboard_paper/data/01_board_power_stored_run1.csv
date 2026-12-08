@@ -1,0 +1,5 @@
+run_id,config_code,parts,typ_cov,max_cov,p_low,p_typ_partial,p_high_partial,p_typ_total,p_high_total,weakest_evidence
+1,B860-ASR,5,2,3,0.0180,1.2500,11.9570,,,unverified
+1,B860-ASUS,6,2,3,0.0180,1.2500,11.9570,,,unverified
+1,B860-GB,5,2,3,0.0180,1.2500,11.9570,,,unverified
+1,B860-MSI,5,2,2,1.5180,1.9320,8.1000,,,inferred_requires_validation
